@@ -1,0 +1,7 @@
+name,title,location,experience,skills,summary
+Aman Gupta,Backend Engineer,Delhi,3 years,Python;Django;Postgres,Backend dev focused on building APIs with Django and FastAPI.
+Riya Sharma,Full Stack Developer,Bengaluru,4 years,React;Python;Django,Full stack developer with React frontend and Django backend experience.
+Mohit Jain,Software Engineer,Jaipur,2 years,Flask;Postgres;Docker,Backend engineer who loves building scalable microservices.
+Priya Singh,Data Scientist,Mumbai,5 years,Python;Pandas;ML;NLP,Data scientist with experience in model building and NLP.
+Sara Khan,Machine Learning Engineer,Hyderabad,3 years,Python;PyTorch;NLP,ML engineer building models and pipelines for production.
+Arjun Mehta,DevOps Engineer,Pune,5 years,AWS;Docker;CI/CD,DevOps specialist focusing on cloud infra and CI/CD automation.
